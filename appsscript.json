@@ -1,0 +1,78 @@
+{
+  "timeZone": "America/Sao_Paulo",
+  "dependencies": {
+    "enabledAdvancedServices": [
+      {
+        "userSymbol": "Drive",
+        "version": "v3",
+        "serviceId": "drive"
+      },
+      {
+        "userSymbol": "Sheets",
+        "version": "v4",
+        "serviceId": "sheets"
+      },
+      {
+        "userSymbol": "Gmail",
+        "version": "v1",
+        "serviceId": "gmail"
+      },
+      {
+        "userSymbol": "Calendar",
+        "version": "v3",
+        "serviceId": "calendar"
+      },
+      {
+        "userSymbol": "AdminDirectory",
+        "version": "directory_v1",
+        "serviceId": "admin"
+      }
+    ]
+  },
+  "webapp": {
+    "access": "DOMAIN",
+    "executeAs": "USER_DEPLOYING"
+  },
+  "runtimeVersion": "V8",
+  "exceptionLogging": "STACKDRIVER",
+  "executionApi": {
+    "access": "DOMAIN"
+  },
+  "urlFetchWhitelist": [
+    "https://maps.googleapis.com/",
+    "https://generativelanguage.googleapis.com/",
+    "https://api.openai.com/",
+    "https://sheets.googleapis.com/",
+    "https://drive.googleapis.com/",
+    "https://www.googleapis.com/"
+  ],
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/spreadsheets.currentonly",
+    "https://www.googleapis.com/auth/drive.file",
+    "https://www.googleapis.com/auth/documents",
+    "https://www.googleapis.com/auth/presentations",
+    "https://www.googleapis.com/auth/gmail.send",
+    "https://www.googleapis.com/auth/admin.directory.user.readonly",
+    "https://www.googleapis.com/auth/script.external_request",
+    "https://www.googleapis.com/auth/userinfo.email"
+  ],
+  "manifest": {
+    "name": "SIG-TE - Sistema Integrado de Gestão de Transporte Escolar",
+    "description": "Sistema completo para gestão de transporte escolar com análise de rotas críticas, frequência de alunos, notificações inteligentes e relatórios automatizados.",
+    "version": "2.1.0",
+    "author": "Secretaria de Educação - Governo do Distrito Federal",
+    "homepage": "https://script.google.com/",
+    "privacy": {
+      "dataCollection": "MINIMAL",
+      "dataUsage": "EDUCATIONAL_TRANSPORT_MANAGEMENT",
+      "dataRetention": "AS_NEEDED",
+      "dataSharing": "NONE"
+    },
+    "security": {
+      "requiresAuthentication": true,
+      "domainRestricted": true,
+      "auditLogging": true
+    }
+    }
+  }
+}
